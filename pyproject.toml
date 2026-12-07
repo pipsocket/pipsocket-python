@@ -45,7 +45,7 @@ dev = [
     "anyio==4.16.0",
     "ruff==0.17.4",
     "pyright==1.1.414",
-    "datamodel-code-generator[ruff]==0.91.0",
+    "datamodel-code-generator[ruff]==0.92.0",
 ]
 
 [build-system]
