@@ -1,5 +1,11 @@
 # pipsocket
 
+> **Pipsocket has rebranded to [Brokersocket](https://brokersocket.com).**
+> This package (`pipsocket`) is deprecated and no longer maintained. Please migrate to the new official Python SDK, [`brokersocket`](https://pypi.org/project/brokersocket/) (`pip install brokersocket`):
+> - Website: https://brokersocket.com
+> - Docs & SDK guide: https://docs.brokersocket.com/sdks
+> - New repository: https://github.com/brokersocket/brokersocket-python
+
 Python client for the Pipsocket API: trade MetaTrader 5 accounts hosted by Pipsocket from Linux,
 macOS or Windows.
 

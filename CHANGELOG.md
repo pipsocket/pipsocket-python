@@ -3,7 +3,11 @@
 Each release names the API document snapshot it was built from (`openapi.json`, with the
 fingerprint `python scripts/spec_diff.py --fingerprint openapi.json` prints).
 
-## Unreleased
+## 0.1.1 (7 Dec 2026)
+
+### Deprecated
+
+- Pipsocket has rebranded to [Brokersocket](https://brokersocket.com). This package is deprecated; install [`brokersocket`](https://pypi.org/project/brokersocket/) (`pip install brokersocket`) instead.
 
 ### Changed
 

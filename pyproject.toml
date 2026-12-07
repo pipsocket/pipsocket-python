@@ -1,7 +1,7 @@
 [project]
 name = "pipsocket"
 dynamic = ["version"]
-description = "Python client for the Pipsocket API: trade MetaTrader 5 accounts hosted by Pipsocket from Linux, macOS or Windows."
+description = "[Deprecated: moved to brokersocket] Python client for the Pipsocket API. Install brokersocket instead."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -9,7 +9,7 @@ requires-python = ">=3.10"
 authors = [{ name = "Pipsocket", email = "support@pipsocket.com" }]
 keywords = ["pipsocket", "trading", "trading-api", "forex", "algotrading", "websocket", "api-client"]
 classifiers = [
-    "Development Status :: 4 - Beta",
+    "Development Status :: 7 - Inactive",
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
@@ -29,8 +29,11 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://pipsocket.com"
-Documentation = "https://docs.pipsocket.com"
+Brokersocket = "https://brokersocket.com"
+"New Package" = "https://pypi.org/project/brokersocket/"
+"New Source" = "https://github.com/brokersocket/brokersocket-python"
+Homepage = "https://brokersocket.com"
+Documentation = "https://docs.brokersocket.com/sdks"
 Source = "https://github.com/pipsocket/pipsocket-python"
 Changelog = "https://github.com/pipsocket/pipsocket-python/blob/main/CHANGELOG.md"
 Issues = "https://github.com/pipsocket/pipsocket-python/issues"
